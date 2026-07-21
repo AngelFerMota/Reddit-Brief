@@ -1,0 +1,16 @@
+.container { max-width: 800px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.header button { padding: 0.4rem 0.8rem; border: 1px solid #ddd; border-radius: 4px; background: white; }
+.error { background: #fde8e8; border: 1px solid #e53e3e; padding: 0.75rem; border-radius: 4px; margin-bottom: 1rem; color: #c53030; }
+.loading, .empty { color: #666; padding: 2rem; text-align: center; }
+.list { display: flex; flex-direction: column; gap: 0.75rem; }
+.run { background: white; border-radius: 8px; padding: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border-left: 4px solid #ccc; }
+.run.success { border-left-color: #48bb78; }
+.run.partial { border-left-color: #ed8936; }
+.run.failed { border-left-color: #e53e3e; }
+.run.running { border-left-color: #4299e1; }
+.runHeader { display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.85rem; color: #666; }
+.status { font-weight: 700; text-transform: uppercase; }
+.stats { display: flex; gap: 1rem; font-size: 0.85rem; color: #555; }
+.errors { margin-top: 0.5rem; font-size: 0.8rem; color: #e53e3e; }
+.errors pre { margin: 0.5rem 0 0; background: #fde8e8; padding: 0.5rem; border-radius: 4px; white-space: pre-wrap; }

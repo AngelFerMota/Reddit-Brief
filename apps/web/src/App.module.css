@@ -1,0 +1,6 @@
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+.nav { background: #ff4500; color: white; padding: 0.75rem 1.5rem; display: flex; align-items: center; gap: 1.5rem; }
+.brand { font-weight: 700; font-size: 1.2rem; margin-right: auto; }
+.nav a { color: white; text-decoration: none; opacity: 0.8; font-weight: 500; }
+.nav a:hover, .nav a.active { opacity: 1; text-decoration: underline; }
+.main { flex: 1; padding: 1.5rem; max-width: 1100px; margin: 0 auto; width: 100%; }
