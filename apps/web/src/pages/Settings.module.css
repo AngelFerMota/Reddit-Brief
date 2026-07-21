@@ -1,0 +1,20 @@
+.container { max-width: 700px; }
+.section { background: white; border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.section h2 { margin: 0 0 1rem; font-size: 1.1rem; }
+.addForm { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
+.addForm input { padding: 0.4rem 0.6rem; border: 1px solid #ddd; border-radius: 4px; font-size: 0.9rem; flex: 1; min-width: 120px; }
+.addForm label { display: flex; align-items: center; gap: 0.3rem; font-size: 0.9rem; }
+.addForm select { padding: 0.3rem; border: 1px solid #ddd; border-radius: 4px; }
+.addForm button { padding: 0.4rem 0.8rem; background: #ff4500; color: white; border: none; border-radius: 4px; font-size: 0.9rem; }
+.addForm button:disabled { opacity: 0.6; }
+.error { background: #fde8e8; border: 1px solid #e53e3e; padding: 0.75rem; border-radius: 4px; margin-bottom: 1rem; color: #c53030; }
+.loading, .empty { color: #666; padding: 1rem; }
+.list { display: flex; flex-direction: column; gap: 0.5rem; }
+.item { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem; border: 1px solid #eee; border-radius: 6px; }
+.item.inactive { opacity: 0.5; }
+.itemInfo { display: flex; flex-direction: column; gap: 0.2rem; }
+.subreddit { font-weight: 600; }
+.meta { font-size: 0.8rem; color: #666; }
+.itemActions { display: flex; gap: 0.4rem; }
+.toggleBtn { padding: 0.3rem 0.6rem; font-size: 0.8rem; border: 1px solid #ccc; border-radius: 4px; background: white; }
+.deleteBtn { padding: 0.3rem 0.6rem; font-size: 0.8rem; border: 1px solid #e53e3e; border-radius: 4px; background: white; color: #e53e3e; }
