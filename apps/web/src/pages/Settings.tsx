@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { api, type Interest } from '../api/client';
+import { parseKeywords } from '../utils/json-helpers';
 import styles from './Settings.module.css';
 
 export function Settings() {
@@ -101,7 +102,7 @@ export function Settings() {
                   <span className={styles.meta}>Priority: {i.priority}</span>
                   {i.keywords !== '[]' && i.keywords !== '' && (
                     <span className={styles.meta}>
-                      Keywords: {(() => { try { return (JSON.parse(i.keywords) as string[]).join(', '); } catch { return i.keywords; } })()}
+                      Keywords: {parseKeywords(i.keywords)}
                     </span>
                   )}
                 </div>

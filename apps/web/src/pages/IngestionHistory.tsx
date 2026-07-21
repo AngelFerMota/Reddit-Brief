@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { api, type IngestionRun } from '../api/client';
+import { parseErrors } from '../utils/json-helpers';
 import styles from './IngestionHistory.module.css';
 
 export function IngestionHistory() {
@@ -55,7 +56,7 @@ export function IngestionHistory() {
               {run.errors && run.errors !== '[]' && (
                 <details className={styles.errors}>
                   <summary>Errors</summary>
-                  <pre>{(() => { try { return (JSON.parse(run.errors) as string[]).join('\n'); } catch { return run.errors; } })()}</pre>
+                  <pre>{parseErrors(run.errors)}</pre>
                 </details>
               )}
             </div>
