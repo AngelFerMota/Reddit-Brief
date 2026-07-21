@@ -45,14 +45,24 @@ export function Settings() {
   };
 
   const handleToggle = async (interest: Interest) => {
-    await api.interests.update(interest.id, { active: !interest.active });
-    void load();
+    try {
+      setError(null);
+      await api.interests.update(interest.id, { active: !interest.active });
+      void load();
+    } catch (e) {
+      setError(String(e));
+    }
   };
 
   const handleDelete = async (id: number) => {
     if (!confirm('Delete this subreddit?')) return;
-    await api.interests.remove(id);
-    void load();
+    try {
+      setError(null);
+      await api.interests.remove(id);
+      void load();
+    } catch (e) {
+      setError(String(e));
+    }
   };
 
   return (

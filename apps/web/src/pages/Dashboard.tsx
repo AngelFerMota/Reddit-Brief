@@ -29,6 +29,8 @@ export function Dashboard() {
       setRunning(true);
       setError(null);
       await api.ingestion.run();
+      // Reload digest after successful ingestion
+      void loadLatestDigest();
     } catch (e) {
       setError(String(e));
     } finally {

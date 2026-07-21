@@ -30,8 +30,13 @@ export function Posts() {
   useEffect(() => { void load(); }, [load]);
 
   const toggleRead = async (post: Post) => {
-    await api.posts.updateReadStatus(post.id, !post.read);
-    void load();
+    try {
+      setError(null);
+      await api.posts.updateReadStatus(post.id, !post.read);
+      void load();
+    } catch (e) {
+      setError(String(e));
+    }
   };
 
   const totalPages = data ? Math.ceil(data.total / data.limit) : 1;
